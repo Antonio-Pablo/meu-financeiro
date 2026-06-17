@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+*.db
+expo-env.d.ts
+
+# Variáveis de ambiente (NUNCA versione suas chaves)
+.env
+.env.local
+dist-check/

@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Meu Financeiro",
+    "slug": "meu-financeiro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "meufinanceiro",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0F766E"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.meufinanceiro.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F766E"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sqlite",
+      "expo-asset",
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "9492e677-c149-4bbf-b945-693832f4cd2c"
+      }
+    },
+    "owner": "pablodevi"
+  }
+}

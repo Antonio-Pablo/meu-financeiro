@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx expo-doctor *)",
+      "Bash(npx expo *)",
+      "PowerShell($adb = \"$env:LOCALAPPDATA\\\\Android\\\\Sdk\\\\platform-tools\\\\adb.exe\"; if \\(Test-Path $adb\\) { Write-Output \"ENCONTRADO: $adb\"; & $adb devices } else { Write-Output \"NAO ENCONTRADO em $adb\" })",
+      "PowerShell(Get-ChildItem -Directory | Where-Object { $_.Name -in @\\('android','ios'\\) } | Select-Object Name, LastWriteTime)",
+      "PowerShell($p = \"node_modules\\\\babel-preset-expo\\\\package.json\"; if \\(Test-Path $p\\) { $v = \\(Get-Content $p -Raw | ConvertFrom-Json\\).version; Write-Output \"babel-preset-expo presente: versao $v\" } else { Write-Output \"babel-preset-expo AUSENTE no node_modules\" })"
+    ]
+  }
+}
