@@ -2,7 +2,7 @@
   "expo": {
     "name": "Meu Financeiro",
     "slug": "meu-financeiro",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "portrait",
     "scheme": "meufinanceiro",
     "userInterfaceStyle": "light",
