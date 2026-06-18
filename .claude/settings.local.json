@@ -10,7 +10,11 @@
       "PowerShell($p = \"node_modules\\\\babel-preset-expo\\\\package.json\"; if \\(Test-Path $p\\) { $v = \\(Get-Content $p -Raw | ConvertFrom-Json\\).version; Write-Output \"babel-preset-expo presente: versao $v\" } else { Write-Output \"babel-preset-expo AUSENTE no node_modules\" })",
       "Bash(git check-ignore *)",
       "Bash(git add *)",
-      "Bash(git commit -m ' *)"
+      "Bash(git commit -m ' *)",
+      "Bash(node -e \"try{require.resolve\\('sharp'\\);console.log\\('SHARP DISPONIVEL'\\)}catch\\(e\\){console.log\\('sharp ausente'\\)}\")",
+      "Bash(ls assets *)",
+      "Bash(node -e \"require\\('sharp'\\);console.log\\('SHARP OK'\\)\")",
+      "Bash(node genicon.mjs)"
     ]
   }
 }
