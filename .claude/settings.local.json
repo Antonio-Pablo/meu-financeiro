@@ -14,7 +14,8 @@
       "Bash(node -e \"try{require.resolve\\('sharp'\\);console.log\\('SHARP DISPONIVEL'\\)}catch\\(e\\){console.log\\('sharp ausente'\\)}\")",
       "Bash(ls assets *)",
       "Bash(node -e \"require\\('sharp'\\);console.log\\('SHARP OK'\\)\")",
-      "Bash(node genicon.mjs)"
+      "Bash(node genicon.mjs)",
+      "Bash(gh auth *)"
     ]
   }
 }
